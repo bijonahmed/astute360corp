@@ -253,7 +253,11 @@ export default function ClientNavbar() {
                       ))}
                     </ul>
                   </li>
-
+ <li className="nav-item">
+                    <Link href="/systems-analyst" className="nav-link">
+                      Systems Analyst 
+                    </Link>
+                  </li>
                   <li className="nav-item">
                     <Link href="/blog" className="nav-link">
                       Blog
