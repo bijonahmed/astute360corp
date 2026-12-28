@@ -134,7 +134,7 @@ export default function SystemsAnalystPage() {
               </div>
 
               {/* Position Summary */}
-              <div className="sa-card">
+              {/* <div className="sa-card d-none">
                 <h4><i className="fas fa-user-tie" style={{ color: "#667eea", marginRight: "6px" }} /> Position Summary</h4>
                 <p>
                   Analyze user access requests and support application security
@@ -143,7 +143,7 @@ export default function SystemsAnalystPage() {
                   user accounts, authorization profiles, and role assignments to
                   ensure appropriate system access and operational support.
                 </p>
-              </div>
+              </div> */}
 
               {/* Responsibilities */}
               <div className="sa-card" style={{ borderLeftColor: "#764ba2" }}>
